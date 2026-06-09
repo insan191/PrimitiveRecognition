@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --font-mono: "Courier New", Courier, monospace;
+
+  --color-page: #080e18;
+  --color-card: #0d1623;
+  --color-card-dark: #060c16;
+  --color-surface: #0f1923;
+  --color-border: #1e2d3d;
+  --color-border-dark: #0f1923;
+  --color-dim: #334155;
+  --color-muted: #4a6278;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-mono);
+  background-color: #080e18;
+  color: #cbd5e1;
+}
+
+#root {
+  min-height: 100vh;
+}
